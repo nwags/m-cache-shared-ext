@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m-cache-shared-ext"
+version = "0.1.0"
+description = "Shared canonical m-cache package for the strict common v1 subset."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Nicholas Wagner" }
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["m_cache_shared_ext*"]

@@ -1,0 +1,7 @@
+{
+  "repo": "py-news-m",
+  "release_role": "Consumer Validator/Signoff Contributor",
+  "required_validation": "pilot article workflow safety and strict-v1 shared API boundary",
+  "evidence_input": "signoff note + blocker/warning list + rollback readiness",
+  "blocker_scope": "pilot article workflow safety drift or strict-v1 boundary drift"
+}

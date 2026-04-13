@@ -1,0 +1,35 @@
+{
+  "candidate_tag": "v0.1.0-rc3",
+  "consumer_signoffs": {
+    "py-earnings-calls-m": {
+      "release_role": "pilot consumer-validator for transcript write-path safety",
+      "signoff_state": "pass",
+      "required_validation_scope": "pilot transcript write-path safety",
+      "rollback_ready": true,
+      "blocker": ""
+    },
+    "py-news-m": {
+      "release_role": "pilot_consumer_validator",
+      "signoff_state": "block",
+      "required_validation_scope": "pilot article workflows",
+      "rollback_ready": true,
+      "blocker": "B002_VALIDATION_FAILURE;B006_CLI_API_SEMANTIC_DRIFT"
+    },
+    "py-fed-m": {
+      "release_role": "Consumer Validator/Signoff Contributor",
+      "signoff_state": "pass",
+      "required_validation_scope": "strict non-pilot applicability and reserved submit behavior safety",
+      "rollback_ready": true,
+      "blocker": ""
+    },
+    "py-sec-edgar-m": {
+      "release_role": "Consumer Validator/Signoff Contributor",
+      "signoff_state": "pass",
+      "required_validation_scope": "strict non-pilot/no-dual-authority safety",
+      "rollback_ready": true,
+      "blocker": ""
+    }
+  },
+  "all_required_consumers_reported": true,
+  "any_blocking_repo": true
+}

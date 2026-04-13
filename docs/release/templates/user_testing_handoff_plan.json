@@ -1,0 +1,14 @@
+{
+  "requires_wave7_2_completion": true,
+  "requires_real_shared_rc_cycle": true,
+  "requires_evidence_bundle_operational": true,
+  "start_gate_satisfied": false,
+  "current_status": {
+    "wave7_2_complete": false,
+    "real_shared_rc_cycle_executed": false,
+    "evidence_bundle_operational": false,
+    "rollback_verified": false,
+    "no_blocking_release_lifecycle_incident": true
+  },
+  "notes": "Gate can be marked satisfied only after all current_status fields required for start are true."
+}

@@ -1,0 +1,7 @@
+{
+  "repo": "py-earnings-calls-m",
+  "release_role": "Consumer Validator/Signoff Contributor",
+  "required_validation": "pilot transcript write-path safety and strict-v1 shared API boundary",
+  "evidence_input": "signoff note + blocker/warning list + rollback readiness",
+  "blocker_scope": "pilot write-path safety drift or strict-v1 boundary drift"
+}

@@ -1,0 +1,17 @@
+{
+  "candidate_tag": "v0.1.0-rc1",
+  "repo": "py-news-m",
+  "release_role": "Consumer Validator/Signoff Contributor",
+  "pin_confirmed": true,
+  "validation_status": "fail",
+  "signoff_state": "block",
+  "blockers": [
+    "B002_VALIDATION_FAILURE_SHIM_EXTERNAL_MODE",
+    "B003_FACADE_MODE_REGRESSION_LOCAL_MODE",
+    "B009_VALIDATION_TIMEOUT_FULL_SUITE"
+  ],
+  "warnings": [
+    "W010_READONLY_PYTEST_CACHE_WARNING"
+  ],
+  "rollback_ready": false
+}

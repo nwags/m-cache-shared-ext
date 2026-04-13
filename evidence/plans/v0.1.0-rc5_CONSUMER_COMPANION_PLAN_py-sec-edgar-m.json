@@ -1,0 +1,7 @@
+{
+  "repo": "py-sec-edgar-m",
+  "release_role": "Consumer Validator/Signoff Contributor",
+  "required_validation": "strict non-pilot, no-dual-authority safety, strict-v1 shared API boundary, CLI/API invariance",
+  "evidence_input": "signoff note + blocker/warning list + rollback readiness",
+  "blocker_scope": "non-pilot or authority-boundary drift"
+}

@@ -1,0 +1,15 @@
+{
+  "candidate_tag": "v0.1.0-rc6",
+  "public_api_frozen": true,
+  "single_shared_rc_tag_policy": true,
+  "required_consumer_repos": [
+    "py-earnings-calls-m",
+    "py-news-m",
+    "py-fed-m",
+    "py-sec-edgar-m"
+  ],
+  "promotion_authority_role": "Release Manager",
+  "rollback_authority_role": "Release Manager",
+  "candidate_status": "closed_rejected",
+  "rc_tag_selection_reason": "v0.1.0-rc5 was rejected; v0.1.0-rc6 evaluated schema-loader compatibility completion and completed refreshed companion evidence ingestion."
+}

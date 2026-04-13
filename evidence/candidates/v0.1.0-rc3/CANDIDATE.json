@@ -1,0 +1,15 @@
+{
+  "candidate_tag": "v0.1.0-rc3",
+  "public_api_frozen": true,
+  "single_shared_rc_tag_policy": true,
+  "required_consumer_repos": [
+    "py-earnings-calls-m",
+    "py-news-m",
+    "py-fed-m",
+    "py-sec-edgar-m"
+  ],
+  "promotion_authority_role": "Release Manager",
+  "rollback_authority_role": "Release Manager",
+  "candidate_status": "closed_rejected",
+  "rc_tag_selection_reason": "v0.1.0-rc2 was rejected; v0.1.0-rc3 evaluated a narrowly targeted py-news-m schema-loader compatibility remediation and completed companion evidence ingestion."
+}

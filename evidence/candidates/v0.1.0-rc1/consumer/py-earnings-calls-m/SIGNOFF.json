@@ -1,0 +1,15 @@
+{
+  "candidate_tag": "v0.1.0-rc1",
+  "repo": "py-earnings-calls-m",
+  "release_role": "Consumer Validator/Signoff Contributor",
+  "pin_confirmed": true,
+  "validation_status": "fail",
+  "signoff_state": "block",
+  "blockers": [
+    "B002_VALIDATION_FAILURE_REQUIRED_EXTERNAL_IMPORT"
+  ],
+  "warnings": [
+    "W010_READONLY_PYTEST_CACHE_WARNING"
+  ],
+  "rollback_ready": false
+}

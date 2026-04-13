@@ -1,0 +1,11 @@
+{
+  "candidate_tag": "v0.1.0-rc5",
+  "rollback_ready": true,
+  "rollback_target_tag": "v0.1.0-rc4",
+  "open_incidents": [
+    "INCIDENT_2026-04-12_RC5_NEWS_SCHEMA_LOADER_SCHEMA_NAME_POSITIONAL_BLOCKER"
+  ],
+  "incident_record_paths": [
+    "evidence/candidates/v0.1.0-rc5/INCIDENT_2026-04-12_RC5_NEWS_SCHEMA_LOADER_SCHEMA_NAME_POSITIONAL_BLOCKER.md"
+  ]
+}

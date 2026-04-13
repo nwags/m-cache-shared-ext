@@ -1,0 +1,17 @@
+{
+  "candidate_tag": "v0.1.0-rc2",
+  "repo": "py-sec-edgar-m",
+  "release_role": "Consumer Validator/Signoff Contributor",
+  "pin_confirmed": false,
+  "validation_status": "failed",
+  "signoff_state": "block",
+  "blockers": [
+    "B001_PIN_MISMATCH_RC2_NOT_PINNED",
+    "B002_VALIDATION_FAILURE_EXTERNAL_SHARED_CONTRACT",
+    "B010_RC_INSTALL_STEP_READONLY_FAILURE"
+  ],
+  "warnings": [
+    "W010_READONLY_PYTEST_CACHE_WARNING"
+  ],
+  "rollback_ready": false
+}

@@ -1,0 +1,35 @@
+{
+  "candidate_tag": "v0.1.0-rc2",
+  "consumer_signoffs": {
+    "py-earnings-calls-m": {
+      "release_role": "Consumer Validator/Signoff Contributor",
+      "signoff_state": "block",
+      "required_validation_scope": "pilot transcript write-path safety",
+      "rollback_ready": false,
+      "blocker": "B001_PIN_MISMATCH_RC2_NOT_PINNED;B009_VALIDATION_TIMEOUT_FULL_SUITE;B010_RC_INSTALL_STEP_READONLY_FAILURE"
+    },
+    "py-news-m": {
+      "release_role": "Consumer Validator/Signoff Contributor",
+      "signoff_state": "block",
+      "required_validation_scope": "pilot article workflows",
+      "rollback_ready": false,
+      "blocker": "B001_PIN_MISMATCH_RC2_NOT_PINNED;B002_VALIDATION_FAILURE_SHIM_EXTERNAL_MODE;B003_FACADE_MODE_REGRESSION_LOCAL_MODE;B002_VALIDATION_FAILURE_NEWS_CLI_TARGETED;B009_VALIDATION_TIMEOUT_FULL_SUITE"
+    },
+    "py-fed-m": {
+      "release_role": "Consumer Validator/Signoff Contributor",
+      "signoff_state": "block",
+      "required_validation_scope": "strict non-pilot applicability and reserved submit behavior safety",
+      "rollback_ready": false,
+      "blocker": "B001_PIN_MISMATCH_RC2_NOT_PINNED;B009_VALIDATION_TIMEOUT_TEST_WAVE4_CONTRACTS;B010_RC_INSTALL_STEP_READONLY_FAILURE"
+    },
+    "py-sec-edgar-m": {
+      "release_role": "Consumer Validator/Signoff Contributor",
+      "signoff_state": "block",
+      "required_validation_scope": "strict non-pilot/no-dual-authority safety",
+      "rollback_ready": false,
+      "blocker": "B001_PIN_MISMATCH_RC2_NOT_PINNED;B002_VALIDATION_FAILURE_EXTERNAL_SHARED_CONTRACT;B010_RC_INSTALL_STEP_READONLY_FAILURE"
+    }
+  },
+  "all_required_consumers_reported": true,
+  "any_blocking_repo": true
+}

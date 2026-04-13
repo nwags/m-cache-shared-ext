@@ -1,0 +1,11 @@
+{
+  "candidate_tag": "v0.1.0-rc2",
+  "rollback_ready": false,
+  "rollback_target_tag": null,
+  "open_incidents": [
+    "INCIDENT_2026-04-12_RC2_COMPANION_BLOCKERS"
+  ],
+  "incident_record_paths": [
+    "evidence/candidates/v0.1.0-rc2/INCIDENT_2026-04-12_RC2_COMPANION_BLOCKERS.md"
+  ]
+}

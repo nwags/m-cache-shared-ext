@@ -1,0 +1,21 @@
+{
+  "candidate_tag": "v0.1.0-rc4",
+  "decision_status": "rejected",
+  "decision_authority_role": "Release Manager",
+  "promotion_prerequisites": {
+    "package_tests_pass": true,
+    "required_consumer_validations_pass": false,
+    "required_signoffs_present": true,
+    "evidence_bundle_complete": true,
+    "no_unresolved_blocking_incident": false
+  },
+  "boundary_attestations": {
+    "strict_common_v1_public_api_unchanged": true,
+    "pilot_vs_non_pilot_behavior_preserved": true,
+    "consumer_applicability_authority_boundaries_preserved": true
+  },
+  "rollback_incident_references": [
+    "evidence/candidates/v0.1.0-rc4/ROLLBACK_OR_INCIDENT_REFERENCES.json",
+    "evidence/candidates/v0.1.0-rc4/INCIDENT_2026-04-12_RC4_NEWS_SCHEMA_LOADER_POSITIONAL_CALL_BLOCKER.md"
+  ]
+}
