@@ -1,0 +1,8 @@
+{
+  "baseline_tag": "v0.1.0-rc9",
+  "baseline_state": "promoted",
+  "release_decision_path": "evidence/candidates/v0.1.0-rc9/DECISION.json",
+  "release_candidate_path": "evidence/candidates/v0.1.0-rc9/CANDIDATE.json",
+  "handoff_gate_path": "evidence/candidates/v0.1.0-rc9/WAVE7_2_USER_TESTING_HANDOFF.json",
+  "notes": "Post-promotion user-testing scaffold for cross-application execution and synthesis."
+}

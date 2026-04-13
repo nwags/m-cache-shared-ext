@@ -1,0 +1,17 @@
+{
+  "baseline_tag": "v0.1.0-rc9",
+  "repo": "py-earnings-calls-m",
+  "report_status": "pending",
+  "sections": {
+    "environment_setup_validation": "pending",
+    "operator_workflows_exercised": "pending",
+    "cli_behavior": "pending",
+    "api_behavior": "pending",
+    "storage_lookup_audit_observations": "pending",
+    "defects_found": [],
+    "severity_repro_likely_ownership": [],
+    "rollback_safety_observations": "pending"
+  },
+  "blocking_defects": 0,
+  "overall_outcome": "pending"
+}

@@ -22,6 +22,19 @@ This directory is the package-side source of truth for RC/stable candidate evide
 - `evidence/candidates/<tag>/ROLLBACK_OR_INCIDENT_REFERENCES.json`
 - `evidence/candidates/<tag>/ROLLBACK_READINESS.md`
 
+## Post-Promotion User Testing
+
+User-testing artifacts for a promoted baseline are stored outside candidate bundles:
+
+- `evidence/user_testing/<promoted-tag>/BASELINE.json`
+- `evidence/user_testing/<promoted-tag>/SHARED_TEST_MATRIX.md`
+- `evidence/user_testing/<promoted-tag>/APP_REPORT_REQUIREMENTS.md`
+- `evidence/user_testing/<promoted-tag>/SHARED_SUMMARY.json`
+- `evidence/user_testing/<promoted-tag>/apps/<repo>/USER_TEST_REPORT.md`
+- `evidence/user_testing/<promoted-tag>/apps/<repo>/USER_TEST_REPORT.json`
+- `evidence/user_testing/<promoted-tag>/synthesis/RC9_USER_TEST_SYNTHESIS.md`
+- `evidence/user_testing/<promoted-tag>/synthesis/RC9_USER_TEST_SYNTHESIS.json`
+
 ## Decision-critical machine-readable files
 
 The required JSON files for release decisions are:

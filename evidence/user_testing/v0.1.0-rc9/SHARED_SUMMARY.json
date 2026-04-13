@@ -1,0 +1,38 @@
+{
+  "baseline_tag": "v0.1.0-rc9",
+  "phase": "post-promotion-user-testing",
+  "overall_status": "pending_reports",
+  "matrix_path": "evidence/user_testing/v0.1.0-rc9/SHARED_TEST_MATRIX.md",
+  "requirements_path": "evidence/user_testing/v0.1.0-rc9/APP_REPORT_REQUIREMENTS.md",
+  "apps": {
+    "py-sec-edgar-m": {
+      "report_md_path": "evidence/user_testing/v0.1.0-rc9/apps/py-sec-edgar-m/USER_TEST_REPORT.md",
+      "report_json_path": "evidence/user_testing/v0.1.0-rc9/apps/py-sec-edgar-m/USER_TEST_REPORT.json",
+      "status": "pending",
+      "blocking_defects": 0
+    },
+    "py-earnings-calls-m": {
+      "report_md_path": "evidence/user_testing/v0.1.0-rc9/apps/py-earnings-calls-m/USER_TEST_REPORT.md",
+      "report_json_path": "evidence/user_testing/v0.1.0-rc9/apps/py-earnings-calls-m/USER_TEST_REPORT.json",
+      "status": "pending",
+      "blocking_defects": 0
+    },
+    "py-fed-m": {
+      "report_md_path": "evidence/user_testing/v0.1.0-rc9/apps/py-fed-m/USER_TEST_REPORT.md",
+      "report_json_path": "evidence/user_testing/v0.1.0-rc9/apps/py-fed-m/USER_TEST_REPORT.json",
+      "status": "pending",
+      "blocking_defects": 0
+    },
+    "py-news-m": {
+      "report_md_path": "evidence/user_testing/v0.1.0-rc9/apps/py-news-m/USER_TEST_REPORT.md",
+      "report_json_path": "evidence/user_testing/v0.1.0-rc9/apps/py-news-m/USER_TEST_REPORT.json",
+      "status": "pending",
+      "blocking_defects": 0
+    }
+  },
+  "synthesis": {
+    "synthesis_md_path": "evidence/user_testing/v0.1.0-rc9/synthesis/RC9_USER_TEST_SYNTHESIS.md",
+    "synthesis_json_path": "evidence/user_testing/v0.1.0-rc9/synthesis/RC9_USER_TEST_SYNTHESIS.json",
+    "status": "pending"
+  }
+}

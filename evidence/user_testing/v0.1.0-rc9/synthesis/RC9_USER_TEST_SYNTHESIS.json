@@ -1,0 +1,16 @@
+{
+  "baseline_tag": "v0.1.0-rc9",
+  "synthesis_status": "pending",
+  "inputs": {
+    "py-sec-edgar-m": "evidence/user_testing/v0.1.0-rc9/apps/py-sec-edgar-m/USER_TEST_REPORT.json",
+    "py-earnings-calls-m": "evidence/user_testing/v0.1.0-rc9/apps/py-earnings-calls-m/USER_TEST_REPORT.json",
+    "py-fed-m": "evidence/user_testing/v0.1.0-rc9/apps/py-fed-m/USER_TEST_REPORT.json",
+    "py-news-m": "evidence/user_testing/v0.1.0-rc9/apps/py-news-m/USER_TEST_REPORT.json"
+  },
+  "defect_rollup": {
+    "blocking": 0,
+    "non_blocking": 0
+  },
+  "cross_app_outcome": "pending",
+  "recommendation": "pending"
+}
